@@ -1,1 +1,1 @@
-# my_python_data_science_projects
+Electrical and Electronics Engineering graduate (B.Engr, EKSU) with hands-on experience across frontend web development (HTML5, CSS3, JavaScript, React), data science & machine learning (Python, Pandas, Scikit-learn, XGBoost), solar PV & inverter systems, and IT/hardware troubleshooting. I enjoy building responsive web interfaces, uncovering insights from data, and solving practical engineering problems for both employers and clients.
